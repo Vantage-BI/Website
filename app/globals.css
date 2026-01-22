@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-white text-gray-900 antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-20 md:py-28 lg:py-32;
+  }
+  
+  .container-custom {
+    @apply mx-auto max-w-7xl px-6 sm:px-8 lg:px-12;
+  }
+  
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-primary-red px-8 py-3.5 text-base font-semibold text-white transition-all duration-200 hover:bg-dark-red focus:outline-none focus:ring-2 focus:ring-primary-red focus:ring-offset-2;
+  }
+  
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border-2 border-primary-red bg-transparent px-8 py-3.5 text-base font-semibold text-primary-red transition-all duration-200 hover:bg-primary-red hover:text-white focus:outline-none focus:ring-2 focus:ring-primary-red focus:ring-offset-2;
+  }
+  
+  .heading-1 {
+    @apply text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl;
+  }
+  
+  .heading-2 {
+    @apply text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl;
+  }
+  
+  .heading-3 {
+    @apply text-2xl font-semibold tracking-tight md:text-3xl;
+  }
+  
+  .body-large {
+    @apply text-lg leading-relaxed md:text-xl;
+  }
+  
+  .body-base {
+    @apply text-base leading-relaxed md:text-lg;
+  }
+}
+
+@keyframes pulse-once {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+@keyframes sweep-once {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
