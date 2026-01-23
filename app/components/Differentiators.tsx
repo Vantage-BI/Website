@@ -195,7 +195,7 @@ export default function Differentiators() {
                     )}
 
                     <div className="relative z-10">
-                      <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6 drop-shadow-sm">
+                      <h3 className="heading-3 text-gray-900 mb-6 drop-shadow-sm">
                         {activeItem?.title}
                       </h3>
                       <p className="text-lg text-gray-800 leading-relaxed drop-shadow-sm">

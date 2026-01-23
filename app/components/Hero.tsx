@@ -49,7 +49,7 @@ export default function Hero() {
           {/* Supporting Line - Below CTA */}
           <p
             ref={supportingRef}
-            className={`text-sm md:text-base text-gray-300/90 drop-shadow-sm transition-opacity duration-700 md:whitespace-nowrap ${
+            className={`body-base text-gray-300/90 drop-shadow-sm transition-opacity duration-700 md:whitespace-nowrap ${
               showSupporting ? 'opacity-100' : 'opacity-0'
             }`}
           >

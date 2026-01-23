@@ -91,7 +91,7 @@ export default function Problem() {
             <div style={getStyle(0)}>
               <h3
                 ref={heading1Ref}
-                className={`text-xl md:text-2xl font-bold text-gray-900 mb-12 text-center transition-all duration-500 ${
+                className={`heading-3 text-gray-900 mb-12 text-center transition-all duration-500 ${
                   heading1Visible || prefersReducedMotion
                     ? 'opacity-100 translate-y-0'
                     : 'opacity-0 translate-y-2.5'
@@ -108,7 +108,7 @@ export default function Problem() {
                   >
                     <div className="flex items-start gap-4">
                       <div className="flex-shrink-0 w-2 h-2 rounded-full bg-gray-400 mt-2" />
-                      <p className="text-lg text-gray-700 leading-relaxed flex-1">
+                      <p className="body-base text-gray-700 flex-1">
                         {cause}
                       </p>
                     </div>
@@ -121,7 +121,7 @@ export default function Problem() {
             <div style={getStyle(5)}>
               <h3
                 ref={heading2Ref}
-                className={`text-xl md:text-2xl font-bold text-gray-900 mb-12 text-center transition-all duration-500 ${
+                className={`heading-3 text-gray-900 mb-12 text-center transition-all duration-500 ${
                   heading2Visible || prefersReducedMotion
                     ? 'opacity-100 translate-y-0'
                     : 'opacity-0 translate-y-2.5'
@@ -136,10 +136,10 @@ export default function Problem() {
                     className="w-full p-10 rounded-2xl bg-white shadow-xl border-l-4 border-primary-red"
                     style={getStyle(6 + index)}
                   >
-                    <h4 className="text-2xl font-semibold text-gray-900 mb-4">
+                    <h4 className="heading-3 text-gray-900 mb-4">
                       {outcome.title}
                     </h4>
-                    <p className="text-lg text-gray-600 leading-relaxed">
+                    <p className="body-base text-gray-600">
                       {outcome.description}
                     </p>
                   </div>
@@ -153,7 +153,7 @@ export default function Problem() {
             className="max-w-2xl mx-auto mt-16 text-center"
             style={getStyle(9)}
           >
-            <p className="text-base md:text-lg text-gray-600 italic leading-relaxed">
+            <p className="body-base text-gray-600">
               Together, these issues compound into systemic business impact.
             </p>
           </div>

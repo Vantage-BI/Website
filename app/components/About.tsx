@@ -16,7 +16,7 @@ export default function About() {
         <div className="max-w-6xl mx-auto">
           {/* Subtle Editorial Label */}
           <div className="mb-10 lg:mb-12" style={getStyle(0)}>
-            <p className="text-xs md:text-sm text-gray-500 uppercase tracking-wider text-center lg:text-left">
+            <p className="section-label text-gray-500 text-center lg:text-left">
               The thinking behind Vantage
             </p>
           </div>
@@ -42,14 +42,14 @@ export default function About() {
               <div className="bg-gradient-to-br from-soft-cream/60 via-light-peach/20 to-white rounded-xl border border-primary-red/10 shadow-md p-6 md:p-8 space-y-6">
                 {/* Zone 1: Identity & Positioning */}
                 <div className="space-y-3">
-                  <h3 className="text-xl md:text-2xl font-semibold text-gray-900">
+                  <h3 className="heading-3 text-gray-900">
                     Abhishek Bandyopadhyay
                   </h3>
-                  <p className="text-sm md:text-base text-gray-600 font-medium">
+                  <p className="text-sm md:text-base text-gray-600 font-semibold">
                     Founder, Vantage
                   </p>
                   <div className="w-12 h-0.5 bg-primary-red/40 rounded-full"></div>
-                  <p className="text-base md:text-lg text-gray-700 leading-snug">
+                  <p className="body-base text-gray-700">
                     Closing the gap between data and decision.
                   </p>
                 </div>

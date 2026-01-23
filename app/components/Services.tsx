@@ -60,7 +60,7 @@ export default function Services() {
               <h3 className="heading-3 text-gray-900 mb-4">
                 {service.title}
               </h3>
-              <p className="body-base text-gray-600 leading-relaxed">
+              <p className="body-base text-gray-600">
                 {service.description}
               </p>
               <div className="mt-6 pt-6 border-t border-gray-100 group-hover:border-primary-red/20 transition-colors">
